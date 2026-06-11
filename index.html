@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IDROOX Studio | FlexiPhysi Support</title>
+    <style>
+        :root {
+            --bg-dark: #160e2a;
+            --primary-purple: #7130bf;
+            --accent-pink: #fe52a1;
+            --text-white: #ffffff;
+            --text-muted: #a39bb4;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-white);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            background: linear-gradient(145deg, #1f143a, #160e2a);
+            border: 2px solid var(--primary-purple);
+            border-radius: 16px;
+            padding: 40px;
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 10px 30px rgba(113, 48, 191, 0.2);
+            text-align: center;
+        }
+
+        .logo-area {
+            margin-bottom: 25px;
+        }
+
+        .studio-name {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: var(--accent-pink);
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            color: var(--text-white);
+            font-weight: 800;
+            margin-bottom: 15px;
+            background: linear-gradient(to right, var(--text-white), var(--text-muted));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .description {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            line-height: 1.6;
+            margin-bottom: 35px;
+        }
+
+        .support-channels {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 35px;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px 24px;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .btn-discord {
+            background-color: var(--primary-purple);
+            color: var(--text-white);
+            border: 1px solid transparent;
+        }
+
+        .btn-discord:hover {
+            background-color: #5d23a4;
+            box-shadow: 0 0 15px rgba(113, 48, 191, 0.5);
+            transform: translateY(-2px);
+        }
+
+        .btn-email {
+            background-color: transparent;
+            color: var(--text-white);
+            border: 2px solid var(--accent-pink);
+        }
+
+        .btn-email:hover {
+            background-color: var(--accent-pink);
+            box-shadow: 0 0 15px rgba(254, 82, 161, 0.4);
+            transform: translateY(-2px);
+        }
+
+        footer {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            border-top: 1px solid rgba(113, 48, 191, 0.3);
+            padding-top: 20px;
+        }
+
+        footer span {
+            color: var(--accent-pink);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo-area">
+            <div class="studio-name">IDROOX Studio</div>
+            <h1>FlexiPhysi Support</h1>
+        </div>
+        
+        <p class="description">
+            Welcome to the official hub for <strong>FlexiPhysi - Active Ragdoll System</strong>. Need assistance, want to report a bug, or have questions about integration? Choose one of our public support channels below.
+        </p>
+
+        <div class="support-channels">
+            
+            <a href="https://discord.gg/qyawBP5SYN" class="btn btn-discord" target="_blank">
+                Join our Discord Community
+            </a>
+            
+            
+            <a href="mailto:m.al.hamid20z@gmail.com" class="btn btn-email">
+                Contact via Direct Email
+            </a>
+        </div>
+
+        <footer>
+            &copy; 2026 IDROOX Studio. Crafted for <span>Unity Developers</span>.
+        </footer>
+    </div>
+
+</body>
+</html>
